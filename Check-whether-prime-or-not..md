@@ -1,3 +1,6 @@
+# Check whether Prime or Not
+
+
 #include <stdio.h> 
 
 int main() 
